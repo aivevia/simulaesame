@@ -65,3 +65,9 @@ The source code is proprietary.
 [![Web App](https://img.shields.io/badge/SimulaEsame-Play%20Online-blue)](https://aivevia.com/simulaesame-web-v116/?utm_source=github&utm_medium=referral&utm_campaign=simulaesame)
 
 [![Google Play](https://img.shields.io/badge/Download-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/details?id=com.aivevia.simulaesame)
+
+## Galleria
+
+![SimulaEsame](Banner%20promozionale%20Simula%20Esame-4.png)
+![Quiz e patenti](Banner%20promozionale%20Simula%20Esame%20con%20quiz%20e%20patenti-2.png)
+![Simulazioni](Banner%20promozionali%20di%20Simula%20Esame-3.png)
