@@ -63,3 +63,5 @@ The source code is proprietary.
 [![App Store](https://img.shields.io/badge/Download-App%20Store-black?logo=apple)](https://apps.apple.com/it/app/simula-esame-test-quiz-online/id6829680369)
 
 [![Web App](https://img.shields.io/badge/SimulaEsame-Play%20Online-blue)](https://aivevia.com/simulaesame-web-v116/?utm_source=github&utm_medium=referral&utm_campaign=simulaesame)
+
+[![Google Play](https://img.shields.io/badge/Download-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/details?id=com.aivevia.simulaesame)
